@@ -1,0 +1,105 @@
+@font-face {
+  font-family: "Playfair Display";
+  src: url("fonts/PlayfairDisplay-italic-latin-9385b6.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Playfair Display";
+  src: url("fonts/PlayfairDisplay-italic-latin-ext-cf184c.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Playfair Display";
+  src: url("fonts/PlayfairDisplay-normal-latin-48d1e9.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Playfair Display";
+  src: url("fonts/PlayfairDisplay-normal-latin-ext-413626.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Public Sans";
+  src: url("fonts/PublicSans-normal-latin-e769ef.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Public Sans";
+  src: url("fonts/PublicSans-normal-latin-ext-98f94f.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0}
+img,iframe{max-width:100%;border:0}
+iframe{width:100%;aspect-ratio:16/9;height:auto;display:block;background:#111}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0;background:#000;color:#fff;padding:.5rem 1rem;z-index:20}
+.skip:focus{left:1rem;top:1rem}
+.embed{margin:2rem 0}
+.embed figcaption{margin-top:.6rem;font-size:.92rem}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+
+:root{
+  --ink:#efe6d6;--bg:#120f18;--panel:#1b1624;--wine:#c45b6a;
+  --gold:#e8d5a3;--muted:#b3a792;--line:#2c2638;
+}
+html,body{background:var(--bg);color:var(--ink)}
+body{font-family:"Public Sans", "Trebuchet MS", system-ui, sans-serif;font-size:18.5px;line-height:1.65}
+.wrap{max-width:52rem;margin:0 auto;padding:0 1.3rem 4.2rem}
+.site-head{padding:1.3rem 0 1.1rem;border-bottom:1px solid var(--line)}
+.brand{text-decoration:none;color:var(--gold)}
+.brand-kicker{display:block;font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--wine)}
+.brand-title{display:block;font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:2.35rem;line-height:1.05;margin-top:.25rem;color:var(--ink);font-weight:500}
+nav.main{display:flex;flex-wrap:wrap;gap:.45rem 1.15rem;margin-top:1rem;font-size:.8rem;letter-spacing:.1em;text-transform:uppercase}
+nav.main a{text-decoration:none;color:var(--muted)}
+nav.main a[aria-current="page"],nav.main a:hover{color:var(--gold)}
+.kicker{color:var(--wine);letter-spacing:.18em;text-transform:uppercase;font-size:.74rem;margin:2.3rem 0 .5rem}
+h1{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:500;font-size:3rem;line-height:1.08;margin:.1rem 0 1rem;color:#fff8ea}
+h2{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:500;font-size:1.85rem;margin:2.1rem 0 .55rem;color:var(--gold)}
+h3{font-size:1.05rem;letter-spacing:.04em;margin:1.4rem 0 .35rem;color:var(--gold)}
+.lead{font-size:1.18rem;color:#f3eadc}
+p{margin:0 0 1.05em}
+.drop::first-letter{float:left;font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:4.8rem;line-height:.78;padding:.15rem .4rem 0 0;color:var(--wine)}
+.clima{display:grid;grid-template-columns:repeat(4,1fr);gap:.6rem;margin:1.2rem 0 1.8rem}
+.clima div{background:var(--panel);border:1px solid var(--line);padding:.7rem .8rem;font-size:.8rem;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.clima strong{display:block;color:var(--gold);font-weight:500;font-size:.95rem;letter-spacing:0;text-transform:none;margin-top:.2rem;font-family:"Playfair Display",Georgia,serif;font-style:italic}
+.letterbox{background:#000;margin:1.6rem -1.3rem;padding:1.4rem 1.3rem 1.1rem;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.letterbox .embed{margin:0}
+.letterbox figcaption{color:var(--muted)}
+blockquote{margin:1.6rem 0;font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:1.45rem;line-height:1.35;color:var(--gold);border:0;padding:0}
+.themes{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin:1.4rem 0}
+.theme-card{background:var(--panel);padding:1.15rem 1.2rem;border-top:3px solid var(--wine)}
+.theme-card a{text-decoration:none;color:var(--ink)}
+.theme-card h2,.theme-card h3{margin-top:0;color:var(--gold)}
+.indice{list-style:none;padding:0;margin:0}
+.indice li{border-bottom:1px solid var(--line);padding:.48rem 0;display:flex;justify-content:space-between;gap:1rem}
+.indice a{text-decoration:none;color:var(--ink)}
+.indice a:hover{color:var(--wine)}
+.meta{color:var(--muted);font-size:.86rem}
+.pager{display:flex;justify-content:space-between;gap:1rem;margin:2.5rem 0}
+.pager a{color:var(--gold);text-decoration:none}
+footer.site{margin-top:3.2rem;border-top:1px solid var(--line);padding-top:1.1rem;color:var(--muted);font-size:.9rem}
+footer.site a{color:var(--gold)}
+.crumb{color:var(--muted);font-size:.8rem;margin:1rem 0 0}
+a{color:var(--wine)}
+@media (max-width:720px){
+  h1{font-size:2.2rem}
+  .clima,.themes{grid-template-columns:1fr 1fr}
+  .letterbox{margin-left:0;margin-right:0}
+}
+@media (max-width:520px){.clima,.themes{grid-template-columns:1fr}}
